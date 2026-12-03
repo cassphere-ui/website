@@ -1,0 +1,57 @@
+/* Shared accessibility and progressive-enhancement rules. */
+.skip-link {
+  position: absolute;
+  z-index: 1000;
+  top: 8px;
+  left: 8px;
+  transform: translateY(-180%);
+  padding: 10px 16px;
+  color: #ffffff;
+  background: #006b68;
+}
+.skip-link:focus {
+  transform: none;
+}
+.noscript-note {
+  padding: 16px;
+  margin: 0;
+  color: #183044;
+  background: #e4f3f0;
+}
+.noscript-note a {
+  text-decoration: underline;
+}
+.svg-definitions {
+  position: absolute;
+}
+[hidden] {
+  display: none !important;
+}
+.route-static-card {
+  position: absolute !important;
+  top: 104px !important;
+  left: 22px !important;
+  right: 22px !important;
+  width: auto !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  transform: none !important;
+  will-change: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.not-found {
+  max-width: 48rem;
+  margin: 15vh auto;
+  padding: 1.5rem;
+}
+.not-found h1 { margin-bottom: 1.5rem; }
+.not-found .button { margin-top: 1rem; }

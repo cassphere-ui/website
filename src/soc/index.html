@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'none'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FEFEFE" id="themeColor">
+<meta name="description" content="Panoreon connects your existing security tools, data, detection, investigation and response in one SOC transformation system.">
+<title>Panoreon | SOC Transformation System by Cassphere</title>
+<link rel="icon" type="image/webp" href="../assets/images/cassphere-mark-light.webp">
+<script src="../assets/js/shared/theme-init.js">
+</script>
+<link rel="stylesheet" href="../assets/css/accessibility.css">
+<link rel="stylesheet" href="../assets/css/soc.css">
+<link rel="stylesheet" href="../assets/css/soc-refinements.css">
+<script type="module" src="../assets/js/pages/soc.js">
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true">
+</div>
+<svg width="0" height="0" aria-hidden="true" class="svg-definitions">
+<defs>
+<symbol id="mark" viewbox="0 0 60 60">
+<path d="M30 3 55 17v27L30 58 5 44V17Z" fill="none" stroke="currentColor" stroke-width="2.5">
+</path>
+<path d="m5 17 25 14 25-14M30 31v27M17 10l26 14v13L30 44l-13-7V23l13-7" fill="none" stroke="currentColor" stroke-width="2.5">
+</path>
+</symbol>
+</defs>
+</svg>
+<header class="container">
+<nav class="nav" aria-label="Main navigation">
+<a href="../" class="brand" aria-label="Back to Cassphere company">
+<span class="cass-mark" aria-hidden="true">
+</span>
+<span class="cass-word" aria-hidden="true">
+</span>
+</a>
+<div class="navlinks">
+<a href="#platform">Platform</a>
+<a href="#investigations">AI investigations</a>
+<a href="#about">About the platform</a>
+<button class="button small" data-demo>Prepare a demo request</button>
+</div>
+<button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme" aria-pressed="false" type="button">
+<span class="theme-icon" aria-hidden="true">☾</span>
+<span class="theme-label">Dark</span>
+</button>
+<button class="mobile-menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+<div class="menu-panel">
+<a href="#platform">Platform</a>
+<a href="#investigations">AI investigations</a>
+<a href="#about">About the platform</a>
+<button class="button small" data-demo>Prepare a demo request</button>
+</div>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<noscript>
+<p class="noscript-note">Interactive demonstrations need JavaScript. For enquiries, email <a href="mailto:cassphere.ltd@gmail.com">cassphere.ltd@gmail.com</a>
+</p>
+</noscript>
+<section class="hero container" id="home">
+<div class="hero-copy">
+<div class="eyebrow">SOC transformation system by Cassphere</div>
+<h1>Panoreon.<br>
+<span>Your SOC,<br> transformed.</span>
+</h1>
+<p>Connect your existing security tools, manage log volume, detect threats, investigate alerts and coordinate response — with your team in control.</p>
+<div class="hero-actions">
+<button class="button" data-demo>Explore a demo <span class="arr">↗</span>
+</button>
+<a href="#platform" class="quiet-link">Explore the platform <span>↓</span>
+</a>
+</div>
+<div class="hero-note">
+<i>
+</i> Connected tools. AI investigation. Human control.</div>
+</div>
+<div class="hero-visual" data-scroll-art>
+<div class="app-shell">
+<div class="window-bar">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<div class="window-address">
+<b>◈</b> Panoreon / Security operations</div>
+<span class="sample-tag">DEMO WORKSPACE</span>
+</div>
+<div class="app-layout">
+<aside class="app-sidebar">
+<div class="app-logo">
+<span>◈</span>Panoreon</div>
+<div class="sel">
+<span class="symbol">▦</span> Overview</div>
+<div>
+<span class="symbol">⌘</span> Connectors</div>
+<div>
+<span class="symbol">≋</span> Log search</div>
+<div>
+<span class="symbol">◎</span> Detections</div>
+<div>
+<span class="symbol">⚑</span> Alerts &amp; cases</div>
+<div>
+<span class="symbol">✧</span> SOC agents</div>
+<div>
+<span class="symbol">⌁</span> Playbooks</div>
+</aside>
+<div class="app-main">
+<div class="app-top">
+<div>
+<h3>Security operations</h3>
+<p>Your team. Your tools. One workspace.</p>
+</div>
+<span class="app-status">● Agents available</span>
+</div>
+<div class="stats">
+<div class="stat">
+<span>COLLECT</span>
+<strong>Connect</strong>
+<small>Your logs &amp; alerts</small>
+</div>
+<div class="stat">
+<span>INVESTIGATE</span>
+<strong>Understand</strong>
+<small>Evidence in context</small>
+</div>
+<div class="stat">
+<span>RESPOND</span>
+<strong>Act</strong>
+<small>With your oversight</small>
+</div>
+</div>
+<div class="app-columns">
+<div class="app-panel">
+<div class="app-panel-title">Alert workspace <span>Sample activity</span>
+</div>
+<div class="alert-row">
+<i class="severity">
+</i>Suspicious sign-in <span class="state">Investigating</span>
+</div>
+<div class="alert-row">
+<i class="severity">
+</i>Unusual network activity <span class="state">In review</span>
+</div>
+<div class="alert-row">
+<i class="severity">
+</i>Privilege change <span class="state">Monitoring</span>
+</div>
+<div class="alert-row">
+<i class="severity">
+</i>Endpoint alert <span class="state">Investigating</span>
+</div>
+</div>
+<div class="app-panel">
+<div class="app-panel-title">Your SOC team <span>✦</span>
+</div>
+<div class="agent-row">
+<div class="agent-avatar">L1</div>
+<div>
+<strong>Triage agent</strong>
+<small>Assessing alerts</small>
+</div>
+</div>
+<div class="mini-bar">
+</div>
+<div class="agent-row">
+<div class="agent-avatar">L2</div>
+<div>
+<strong>Investigation agent</strong>
+<small>Examining evidence</small>
+</div>
+</div>
+<div class="mini-bar">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div id="platform" class="container alert-intro">
+<p>Follow one alert through your SOC.</p>
+</div>
+<div class="alert-route" id="alertRoute">
+<svg class="route-svg" aria-hidden="true">
+<path id="routeTrack">
+</path>
+<path id="routeProgress">
+</path>
+</svg>
+<article id="movingAlert" class="moving-alert" aria-label="Illustrative security alert AL-1042">
+<div class="moving-alert-head">
+<span class="alert-icon" aria-hidden="true">!</span>
+<span class="alert-reference">AL-1042</span>
+<span class="moving-status" id="movingStatus">Received</span>
+</div>
+<h3>Security alert</h3>
+<p id="movingSummary">Alert received and archived.</p>
+<div class="moving-alert-bottom">
+<span id="movingDetail">Source record attached</span>
+<span class="moving-count" id="movingCount">01 / 04</span>
+</div>
+</article>
+<section class="feature route-feature  container" id="collect" data-route-stage="0">
+<div class="feature-copy reveal">
+<div class="overline">
+<span class="feature-number">01</span>COLLECTION &amp; DETECTION</div>
+<h2>Your stack.<br> Your data.<br>
+<span>A connected SOC.</span>
+</h2>
+<p>Collect logs and alerts from your existing tools. Normalize logs to OCSF, reduce noise and retain a long-term copy. Run detection rules on the logs, or receive alerts directly from your security tools.</p>
+<div class="feature-tags">
+<span>Log &amp; alert connectors</span>
+<span>Normalization</span>
+<span>Detection rules</span>
+</div>
+</div>
+<div class="feature-visual">
+<div class="route-surface">
+<div class="route-surface-title">
+<span>ALERT WORKSPACE</span>
+<span class="illustrative-tag">Illustrative demo</span>
+</div>
+<p class="route-subheading">Logs and external alerts</p>
+<div class="alert-dock" data-dock="0" aria-hidden="true">
+</div>
+<div class="source-categories">
+<span>Cloud &amp; identity</span>
+<span>Endpoint &amp; network</span>
+<span>SIEM &amp; EDR</span>
+</div>
+<div class="route-support">
+<div class="support-heading">A place for your alerts</div>
+<div class="source-summary">
+<span class="support-icon">↘</span>
+<div>
+<strong>Logs or existing alerts</strong>
+<small>Detected and external alerts enter Alert Management.</small>
+</div>
+<span class="support-check">✓</span>
+</div>
+</div>
+<div class="route-surface-footer">
+<span>COLLECT &amp; DETECT</span>
+<span>01 / 04</span>
+</div>
+</div>
+</div>
+</section>
+<section class="feature route-feature reverse container" id="investigations" data-route-stage="1">
+<div class="feature-copy reveal">
+<div class="overline">
+<span class="feature-number">02</span>ALERT TRIAGE</div>
+<h2>Less digging.<br>
+<span>Deeper<br> understanding.</span>
+</h2>
+<p>Alert Management archives, groups and triages alerts. L1 agents assess alerts; L2 agents investigate those requiring more context. Verdicts include evidence, with autonomy limits set by your team.</p>
+<div class="feature-tags">
+<span>SOC agents</span>
+<span>Threat intelligence</span>
+<span>Evidence &amp; reasoning</span>
+</div>
+</div>
+<div class="feature-visual">
+<div class="route-surface">
+<div class="route-surface-title">
+<span>INVESTIGATION WORKSPACE</span>
+<span class="illustrative-tag">Illustrative demo</span>
+</div>
+<p class="route-subheading">Context that stays with the alert</p>
+<div class="alert-dock" data-dock="1" aria-hidden="true">
+</div>
+<div class="route-support investigation-support">
+<div class="support-heading">
+<span>✧ AI investigation</span>
+<span>Evidence-led</span>
+</div>
+<div class="support-finding">
+<span>✓</span>
+<div>
+<strong>Context examined</strong>
+<small>Related telemetry and threat intelligence</small>
+</div>
+</div>
+<div class="support-finding">
+<span>✓</span>
+<div>
+<strong>Evidence connected</strong>
+<small>Verdict supported by evidence</small>
+</div>
+</div>
+<div class="support-finding">
+<span>✓</span>
+<div>
+<strong>Next step explained</strong>
+<small>Reasoning your team can assess</small>
+</div>
+</div>
+</div>
+<div class="route-surface-footer">
+<span>INVESTIGATE WITH CONTEXT</span>
+<span>02 / 04</span>
+</div>
+</div>
+</div>
+</section>
+<section class="feature route-feature  container" id="response" data-route-stage="2">
+<div class="feature-copy reveal">
+<div class="overline">
+<span class="feature-number">03</span>CASE INVESTIGATION &amp; RESPONSE</div>
+<h2>From knowing<br> to doing.<br>
+<span>On your terms.</span>
+</h2>
+<p>Promote or correlate alerts into a case. Gather evidence using tasks, hunts, playbooks and the L3 investigation agent. Response actions that touch customer systems wait for human approval.</p>
+<div class="feature-tags">
+<span>Response workflows</span>
+<span>Approval gates</span>
+<span>Action history</span>
+</div>
+</div>
+<div class="feature-visual">
+<div class="route-surface">
+<div class="route-surface-title">
+<span>RESPONSE WORKSPACE</span>
+<span class="illustrative-tag">Illustrative demo</span>
+</div>
+<p class="route-subheading">Automation with oversight</p>
+<div class="alert-dock" data-dock="2" aria-hidden="true">
+</div>
+<div class="route-support response-support">
+<div class="approval-step">
+<span class="support-icon">✓</span>
+<div>
+<strong>Human review</strong>
+<small>Required for customer-system actions</small>
+</div>
+<span class="approval-badge">Review</span>
+</div>
+<div class="workflow-link">
+</div>
+<div class="playbook-step">
+<span class="support-icon">↗</span>
+<div>
+<strong>Case investigation &amp; playbook</strong>
+<small>Gather evidence and execute approved actions.</small>
+</div>
+</div>
+</div>
+<div class="route-surface-footer">
+<span>REVIEW &amp; RESPOND</span>
+<span>03 / 04</span>
+</div>
+</div>
+</div>
+</section>
+<section class="feature route-feature reverse container" id="case-record" data-route-stage="3">
+<div class="feature-copy reveal">
+<div class="overline">
+<span class="feature-number">04</span>CASES &amp; ACTIVITY HISTORY</div>
+<h2>The outcome.<br>
+<span>And everything<br> behind it.</span>
+</h2>
+<p>Close the case with an outcome, reason and root cause. Preserve evidence, decisions and response history; dispositions can inform future rules and triage.</p>
+<div class="feature-tags">
+<span>Case workspace</span>
+<span>Activity history</span>
+<span>Traceable decisions</span>
+</div>
+</div>
+<div class="feature-visual">
+<div class="route-surface">
+<div class="route-surface-title">
+<span>CASE WORKSPACE</span>
+<span class="illustrative-tag">Illustrative demo</span>
+</div>
+<p class="route-subheading">The whole investigation, together</p>
+<div class="alert-dock" data-dock="3" aria-hidden="true">
+</div>
+<div class="route-support case-support">
+<div class="support-heading">
+<span>◫ Case record</span>
+<span>AL-1042</span>
+</div>
+<div class="case-line">
+<span>✓</span> Evidence &amp; context <small>Attached</small>
+</div>
+<div class="case-line">
+<span>✓</span> Investigation findings <small>Recorded</small>
+</div>
+<div class="case-line">
+<span>✓</span> Review &amp; response <small>Recorded</small>
+</div>
+</div>
+<div class="route-surface-footer">
+<span>RECORD &amp; REVISIT</span>
+<span>04 / 04</span>
+</div>
+</div>
+</div>
+</section>
+<p class="route-demo-note container">Illustrative workflow. The same alert remains connected throughout; no live security actions are performed.</p>
+</div>
+<section class="operations container" id="reports">
+<div class="section-header reveal">
+<div>
+<div class="eyebrow">Performance &amp; insights</div>
+<h2>See the impact.<br>
+<span>Measure what matters.</span>
+</h2>
+</div>
+<p>Explore the reports and evaluation measures that can help your team track security operations. Report previews are placeholders until validated data is available.</p>
+</div>
+<div class="operations-grid report-grid">
+<article class="operation-card reveal">
+<div class="report-visual">
+<span class="report-label">Report preview</span>
+<div class="preview-chart" aria-label="Empty chart placeholder">
+<div class="chart-grid">
+</div>
+<span>Awaiting data</span>
+</div>
+<div class="chart-caption">Ingested · retained · forwarded</div>
+</div>
+<h3>Data efficiency report</h3>
+<p>Track log volume, reduction and downstream data usage.</p>
+</article>
+<article class="operation-card reveal">
+<div class="report-visual">
+<span class="report-label">Report preview</span>
+<div class="preview-chart" aria-label="Empty chart placeholder">
+<div class="chart-grid">
+</div>
+<span>Awaiting data</span>
+</div>
+<div class="chart-caption">Coverage · rule health · alert dispositions</div>
+</div>
+<h3>Detection &amp; alert quality</h3>
+<p>Review detection coverage, rule health and alert triage outcomes.</p>
+</article>
+<article class="operation-card reveal">
+<div class="report-visual">
+<span class="report-label">Evaluation preview</span>
+<div class="preview-chart" aria-label="Empty evaluation placeholder">
+<div class="chart-grid">
+</div>
+<span>Awaiting data</span>
+</div>
+<div class="chart-caption">Triage · investigation · response</div>
+</div>
+<h3>SOC performance review</h3>
+<p>Compare investigation time, response approvals and case outcomes during an evaluation.</p>
+</article>
+</div>
+</section>
+<section class="about" id="about">
+<div class="container about-inner">
+<div class="reveal">
+<div class="eyebrow">About the platform</div>
+<h2>Security is a<br>
+<em>team sport.</em>
+</h2>
+<div class="launch-pad" aria-hidden="true">
+<div class="launch-logo">
+<span class="cass-mark">
+</span>
+<span class="cass-word">
+</span>
+</div>
+<svg class="trampoline-illustration" viewbox="0 0 280 100" fill="none">
+<path d="M36 39 54 80M244 39 226 80M75 39 85 80M205 39 195 80" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+</path>
+<ellipse class="launch-bed" cx="140" cy="36" rx="112" ry="19" fill="var(--bg)" stroke="currentColor" stroke-width="3">
+</ellipse>
+<ellipse cx="140" cy="36" rx="92" ry="13" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 5">
+</ellipse>
+</svg>
+</div>
+</div>
+<div class="about-right reveal">
+<h3 class="team-statement">
+<span class="team-opening">We, at <span class="landing-logo" role="img" aria-label="Cassphere">
+<span class="cass-mark">
+</span>
+<span class="cass-word">
+</span>
+</span>,</span> are building the team behind your security team.</h3>
+<p>Security operations means connecting information, asking the next question, and deciding what to do. That work deserves a platform built around the whole process.</p>
+<p>Panoreon brings collection, detection, investigation, and response closer together—giving analysts more context and keeping people in control of the decisions that matter.</p>
+</div>
+</div>
+</section>
+<section class="cta container reveal" id="demo">
+<div class="eyebrow">See Panoreon in action</div>
+<h2>Your team has the judgement.<br>
+<span>Give them the backup.</span>
+</h2>
+<p>Let’s talk about your environment, your workflows, and what the platform could bring to your SOC.</p>
+<button class="button" data-demo>Let’s meet your SOC <span class="arr">↗</span>
+</button>
+<small>Start with a conversation. Build an evaluation around your needs.</small>
+</section>
+</main>
+<footer class="footer container">
+<a class="brand" href="../" aria-label="Cassphere homepage">
+<span class="cass-mark" aria-hidden="true">
+</span>
+<span class="cass-word" aria-hidden="true">
+</span>
+</a>
+<div class="footer-contact">
+<a href="mailto:cassphere.ltd@gmail.com">cassphere.ltd@gmail.com</a>
+<div class="socials">
+<span>LinkedIn · coming soon</span>
+<span>X · coming soon</span>
+<span>YouTube · coming soon</span>
+</div>
+</div>
+<span class="copyright">© <span id="year">2026</span> Cassphere</span>
+</footer>
+<dialog id="demoDialog">
+<button class="close" aria-label="Close dialog">×</button>
+<div class="eyebrow">Meet your SOC’s next chapter</div>
+<h2>Let’s make it relevant to you.</h2>
+<p>Prepare a short introduction for a Panoreon demo.</p>
+<form id="demoForm">
+<label>Your organisation<input name="organisation" placeholder="Company name" maxlength="100" required>
+</label>
+<label>What would you like to explore?<select name="interest">
+<option>End-to-end platform walkthrough</option>
+<option>AI triage &amp; investigation</option>
+<option>Data collection &amp; detection</option>
+<option>Playbooks &amp; response</option>
+</select>
+</label>
+<button class="button" type="submit">Download demo request <span class="arr">↓</span>
+</button>
+<p class="prototype-note">Download a brief to share with your team. This preview sends no request and books no meeting.</p>
+</form>
+</dialog>
+</body>
+</html>
+

@@ -1,0 +1,393 @@
+* {
+  box-sizing:border-box
+}
+body {
+  margin:0;
+  background:#11181a;
+  color:#eaf3f1;
+  font:16px Arial,sans-serif
+}
+main {
+  max-width:1100px;
+  margin:auto;
+  padding:26px 22px
+}
+.brand {
+  font-size:13px;
+  letter-spacing:3px;
+  color:#98b4b2;
+  font-weight:700
+}
+header {
+  text-align:center;
+  margin:24px 0 24px
+}
+h1 {
+  font-size:clamp(26px,4vw,44px);
+  letter-spacing:-1.5px;
+  margin:0 0 10px
+}
+header p {
+  color:#a5bfba;
+  margin:0;
+  min-height:20px
+}
+.stage {
+  position:relative;
+  max-width:950px;
+  margin:auto;
+  border:1px solid #2c4141;
+  border-radius:20px;
+  overflow:hidden;
+  background:#131c1e;
+  outline:none
+}
+.stage:focus-visible {
+  outline:2px solid #09a5a3
+}
+svg {
+  display:block;
+  width:100%;
+  max-height:none
+}
+.node {
+  color:#648080;
+  transition:transform 1.4s cubic-bezier(.25,.72,.22,1),opacity .7s
+}
+.node.red {
+  color:#ff7775
+}
+.node.teal {
+  color:#09a5a3
+}
+.disc {
+  stroke:currentColor;
+  stroke-width:2;
+  fill:#1b2b2d;
+  transition:fill .55s,stroke .55s
+}
+.halo {
+  fill:none;
+  stroke:currentColor;
+  stroke-width:7;
+  opacity:.08
+}
+.red .disc {
+  fill:#302225
+}
+.teal .disc {
+  fill:#163233
+}
+.category {
+  font-size:19px;
+  font-weight:700;
+  fill:#dae7e5;
+  text-anchor:middle
+}
+.detail {
+  font-size:14px;
+  fill:#a8bfbc;
+  text-anchor:middle
+}
+.red .detail {
+  fill:#ffaaa6
+}
+.teal .detail {
+  fill:#9de2dc
+}
+.spoke {
+  stroke:#52696b;
+  stroke-width:1.8;
+  stroke-dasharray:5 7;
+  transition:stroke .55s,opacity 1.2s
+}
+.spoke.red {
+  stroke:#d16f70
+}
+.spoke.teal {
+  stroke:#09a5a3;
+  stroke-dasharray:none;
+  animation:pulse 1.65s ease infinite
+}
+.teal .halo {
+  animation:halo 1.65s ease infinite
+}
+.particle {
+  fill:#88f7e8;
+  opacity:0;
+  filter:drop-shadow(0 0 4px #09a5a3)
+}
+.particle.on {
+  opacity:1
+}
+.core {
+  fill:#1d2d2f;
+  stroke:#627b7c;
+  stroke-width:2;
+  transition:opacity .7s,fill .6s,stroke .6s
+}
+.core.teal {
+  fill:#173a39;
+  stroke:#09a5a3
+}
+.core-label {
+  fill:#c7d9d5;
+  text-anchor:middle;
+  font-size:20px;
+  font-weight:700;
+  transition:opacity .6s
+}
+.merging .core-label,.merging .spoke,.merging .particle,.merging .category,.merging .detail {
+  opacity:0;
+  animation:none;
+  transition:opacity .9s
+}
+.orb {
+  fill:#153b3a;
+  stroke:#09a5a3;
+  stroke-width:2;
+  opacity:0;
+  transform-origin:500px 280px;
+  transform:scale(.48);
+  transition:opacity .65s,transform 1.2s cubic-bezier(.2,.75,.25,1);
+  filter:drop-shadow(0 0 35px #09a5a328)
+}
+.orb.show {
+  opacity:1;
+  transform:scale(1)
+}
+.orb.expand {
+  transform:scale(5.2);
+  stroke-width:0;
+  fill:#153b3a;
+  transition:transform .68s cubic-bezier(.65,.05,.2,1)
+}
+.letter {
+  fill:#eaf3f1;
+  font-weight:700;
+  font-size:14px;
+  text-anchor:middle;
+  transition:transform 1.7s cubic-bezier(.2,.72,.24,1),font-size 1.7s cubic-bezier(.2,.72,.24,1),opacity .55s;
+  opacity:0
+}
+.letter.visible {
+  opacity:1
+}
+.letter.arrive {
+  font-size:57px
+}
+.endorse {
+  fill:#b9d9d3;
+  font-size:20px;
+  letter-spacing:1px;
+  text-anchor:middle;
+  opacity:0;
+  transform-origin:500px 342px;
+  transform:translateY(22px) scale(.82)
+}
+.endorse.show {
+  animation:bounce .72s cubic-bezier(.2,.9,.3,1) forwards
+}
+.status {
+  text-align:center;
+  min-height:67px;
+  padding-top:16px
+}
+.phase {
+  font-size:11px;
+  letter-spacing:2px;
+  font-weight:700;
+  color:#9bb8b5;
+  margin-bottom:8px
+}
+.phase.red {
+  color:#ff9290
+}
+.phase.teal {
+  color:#72ddd5
+}
+.caption {
+  color:#b9d0cc;
+  font-size:15px
+}
+.progress {
+  display:flex;
+  justify-content:center;
+  gap:6px;
+  margin:12px 0
+}
+.progress i {
+  width:22px;
+  height:3px;
+  border-radius:3px;
+  background:#364a4b
+}
+.progress .red {
+  background:#ff7775
+}
+.progress .teal {
+  background:#09a5a3
+}
+@keyframes pulse {
+  0%,100% {
+    opacity:.45
+  }
+  50% {
+    opacity:1
+  }
+}
+@keyframes halo {
+  0%,100% {
+    opacity:.06
+  }
+  50% {
+    opacity:.22
+  }
+}
+@keyframes bounce {
+  0% {
+    opacity:0;
+    transform:translateY(22px) scale(.82)
+  }
+  65% {
+    opacity:1;
+    transform:translateY(-5px) scale(1.04)
+  }
+  100% {
+    opacity:1;
+    transform:translateY(0) scale(1)
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  * {
+    animation:none!important;
+    transition:none!important
+  }
+  .endorse.show {
+    opacity:1;
+    transform:none
+  }
+}
+@media(max-width:600px) {
+  main {
+    padding:17px 10px
+  }
+  svg {
+    max-height:none
+  }
+  .caption {
+    font-size:13px
+  }
+  .status {
+    min-height:90px
+  }
+}
+.node,.spoke {
+  opacity:0
+}
+.node.emerged,.spoke.emerged {
+  opacity:1
+}
+.node.emerged {
+  transition:transform 1.4s cubic-bezier(.25,.72,.22,1),opacity .65s
+}
+.merging .spoke {
+  opacity:0
+}
+.afterglow {
+  opacity:0;
+  transition:opacity .9s;
+  pointer-events:none
+}
+.afterglow.show {
+  opacity:1
+}
+.glow-point {
+  animation:afterglow 2.8s ease-in-out infinite;
+  transform-box:fill-box;
+  transform-origin:center
+}
+.endorse {
+  transform-box:fill-box;
+  transform-origin:center
+}
+.endorse.show {
+  animation:land .9s ease-out forwards
+}
+@keyframes land {
+  0% {
+    opacity:0;
+    transform:translateY(-36px) scale(.85)
+  }
+  40% {
+    opacity:1;
+    transform:translateY(0) scale(1.05,.9)
+  }
+  65% {
+    opacity:1;
+    transform:translateY(-15px) scale(.98,1.06)
+  }
+  85% {
+    opacity:1;
+    transform:translateY(0) scale(1.02,.97)
+  }
+  100% {
+    opacity:1;
+    transform:translateY(0) scale(1)
+  }
+}
+@keyframes afterglow {
+  0%,100% {
+    opacity:.4;
+    transform:scale(.8)
+  }
+  50% {
+    opacity:.95;
+    transform:scale(1.2)
+  }
+}
+.orb.expand {
+  transition:transform 1.5s cubic-bezier(.3,.65,.2,1),fill .6s;
+  fill:#153b3a
+}
+.glow-point {
+  animation-duration:3.6s;
+  filter:drop-shadow(0 0 4px #09a5a3)
+}
+@media(prefers-reduced-motion:reduce) {
+  .glow-point {
+    animation:none!important
+  }
+}
+main {
+  padding:16px 12px 0
+}
+header {
+  margin:10px 0 16px
+}
+h1 {
+  font-size:clamp(23px,4vw,40px)
+}
+.stage {
+  max-width:100%;
+  border:0
+}
+.status {
+  padding-top:10px;
+  min-height:75px
+}
+body {
+  overflow:hidden
+}
+@media(max-width:600px) {
+  header p {
+    font-size:13px;
+    margin:0 8px
+  }
+  .status {
+    min-height:100px
+  }
+  main {
+    padding:10px 8px 0
+  }
+}

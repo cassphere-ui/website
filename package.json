@@ -1,0 +1,14 @@
+{
+  "name": "cassphere-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cassphere corporate website and Panoreon SOC walkthrough",
+  "scripts": {
+    "dev": "python3 scripts/serve.py",
+    "build": "python3 scripts/build.py",
+    "check": "python3 scripts/check.py",
+    "test": "python3 -m unittest discover -s tests -v && node --test tests/theme.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,914 @@
+/* Shared Cassphere typography: display, section, and body. */
+:root {
+  --display:clamp(3rem,5.25vw,5.15rem);
+  --heading:clamp(2rem,4.15vw,3.8rem);
+  --body:1rem;
+  --action:#006b68;
+  --button:#123735;
+  --button-ink:#f4fffd
+}
+:root[data-theme=dark] {
+  --action:#76dcd2;
+  --button:#a2e8df;
+  --button-ink:#112523
+}
+body {
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-size:var(--body);
+  line-height:1.6
+}
+.container {
+  width:min(1240px,calc(100% - 96px))
+}
+.nav {
+  height:84px
+}
+.navlinks {
+  gap:24px
+}
+.navlinks a,.button,.quiet-link,.theme-toggle,.footer,.eyebrow,.overline,.feature-number,.feature-tags span,.route-demo-note,.copyright,.hero-note,.cta small {
+  font-family:inherit;
+  font-size:var(--body);
+  letter-spacing:0
+}
+.button {
+  color:var(--button-ink);
+  background:var(--button);
+  padding:13px 18px;
+  min-height:46px;
+  gap:12px
+}
+.button .arr {
+  display:none
+}
+.button:hover {
+  color:var(--button-ink);
+  background:var(--button);
+  filter:brightness(1.15)
+}
+.eyebrow,.overline {
+  font-weight:650;
+  color:var(--action);
+  text-transform:none
+}
+.feature-number {
+  border:0;
+  padding:0;
+  opacity:.65
+}
+.hero {
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:36px;
+  min-height:0;
+  padding-block:76px 88px
+}
+.hero-copy {
+  padding:0
+}
+.hero:before {
+  display:none
+}
+.hero h1 {
+  font-size:var(--display);
+  line-height:1.08;
+  letter-spacing:-.068em;
+  font-weight:650;
+  margin:20px 0
+}
+.hero h1 span,h2 span {
+  color:var(--action)!important
+}
+.hero p,.section-header>p,.feature p,.route-feature .feature-copy p,.operation-card p,.about p,.cta p {
+  font-size:var(--body);
+  line-height:1.6;
+  color:var(--muted);
+  max-width:52ch
+}
+.hero-actions {
+  flex-wrap:wrap
+}
+.hero-note {
+  display:none
+}
+.hero-visual {
+  width:100%;
+  height:auto;
+  min-width:0;
+  min-height:0;
+  aspect-ratio:1.12;
+  transform:none;
+  margin:0;
+  perspective:none
+}
+.hero-visual .app-shell {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  transform:none;
+  box-shadow:0 18px 55px #00000012
+}
+.app-layout {
+  grid-template-columns:110px minmax(0,1fr)
+}
+.app-main {
+  padding:15px;
+  min-width:0
+}
+.app-sidebar {
+  padding:12px 5px
+}
+.app-sidebar>div:not(.app-logo) {
+  padding:7px 4px
+}
+.app-columns {
+  gap:8px
+}
+.stats {
+  gap:6px
+}
+.stat {
+  padding:8px
+}
+.app-panel {
+  padding:8px
+}
+.app-top {
+  margin-bottom:12px
+}
+.hero-visual :is(.window-address,.sample-tag,.app-logo,.app-sidebar div,.app-top p,.app-status,.stat span,.stat strong,.stat small,.app-panel-title,.alert-row,.state,.agent-row strong,.agent-row small) {
+  font-family:inherit;
+  font-size:var(--body);
+  letter-spacing:0;
+  line-height:1.25
+}
+.hero-visual .app-top h3 {
+  font-size:var(--body)
+}
+.app-columns {
+  grid-template-columns:1fr
+}
+.hero-visual .app-columns>.app-panel:nth-child(2) {
+  display:none
+}
+.app-sidebar .symbol {
+  display:none
+}
+.app-status,.sample-tag {
+  display:none
+}
+.window-address {
+  margin:0 auto
+}
+.hero-visual .alert-row {
+  flex-wrap:wrap;
+  gap:5px;
+  padding:9px 0
+}
+.hero-visual .stat small {
+  display:none
+}
+.app-sidebar .app-logo {
+  padding-bottom:12px
+}
+.section-header {
+  padding-block:52px 30px;
+  gap:32px;
+  align-items:end
+}
+.section-header h2,.route-feature h2,.about h2,.cta h2 {
+  font-size:var(--heading);
+  font-weight:650;
+  letter-spacing:-.052em;
+  line-height:1.08
+}
+.section-header h2 br,.route-feature h2 br {
+  display:none
+}
+.section-header h2 span,.route-feature h2 span {
+  display:block
+}
+.section-header>p {
+  max-width:40ch
+}
+.route-feature,.route-feature.reverse {
+  min-height:760px;
+  gap:48px;
+  padding-block:60px;
+  align-items:center
+}
+.route-feature .feature-copy {
+  background:var(--bg)
+}
+.route-feature .feature-visual {
+  height:660px
+}
+.route-feature .feature-copy p {
+  max-width:44ch
+}
+.route-surface-title,.route-surface-footer,.moving-alert :is(h3,p,span),.route-support :is(strong,small,span,div),.source-categories span,.illustrative-tag {
+  font-family:inherit;
+  font-size:var(--body);
+  letter-spacing:0;
+  line-height:1.4
+}
+.route-surface-title {
+  padding:20px 22px 0;
+  align-items:start
+}
+.route-surface-footer {
+  bottom:20px
+}
+.moving-alert {
+  width:min(390px,34vw);
+  padding:18px
+}
+.moving-alert h3 {
+  font-weight:650
+}
+.moving-alert-bottom {
+  flex-wrap:wrap;
+  gap:4px
+}
+.route-support {
+  top:355px;
+  transform:none
+}
+.source-categories {
+  top:295px;
+  flex-wrap:wrap
+}
+.support-finding,.case-line {
+  padding-block:8px
+}
+.route-surface-footer,.route-demo-note {
+  color:var(--muted)
+}
+.route-demo-note {
+  padding:20px 0 56px
+}
+.route-subheading {
+  display:none
+}
+.route-svg #routeTrack {
+  opacity:.5
+}
+.operations {
+  padding-block:55px 82px
+}
+.report-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px
+}
+.operation-card {
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:20px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--surface);
+  box-shadow:none;
+  min-width:0
+}
+.operation-card h3 {
+  font-size:var(--body);
+  font-weight:650;
+  line-height:1.4;
+  letter-spacing:0;
+  margin:0
+}
+.operation-card p {
+  margin:0
+}
+.report-visual {
+  height:198px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  gap:9px
+}
+.report-label,.chart-caption {
+  font-size:var(--body);
+  color:var(--muted)
+}
+.preview-chart {
+  flex:1;
+  display:grid;
+  place-items:center;
+  position:relative;
+  overflow:hidden;
+  border-bottom:1px solid var(--line);
+  border-left:1px solid var(--line)
+}
+.chart-grid {
+  position:absolute;
+  inset:0;
+  background:repeating-linear-gradient(to top,transparent 0 24%,var(--line) 25%,transparent 26%)
+}
+.preview-chart span {
+  z-index:1;
+  background:var(--bg);
+  color:var(--muted);
+  padding:4px 8px;
+  border:1px dashed var(--line);
+  border-radius:4px
+}
+.chart-caption {
+  line-height:1.25
+}
+.about {
+  padding:76px 0
+}
+.about-inner {
+  align-items:center;
+  grid-template-columns:1fr 1fr;
+  gap:60px
+}
+.about h2 em {
+  font-style:normal;
+  color:var(--action)
+}
+.team-signature {
+  display:flex;
+  align-items:baseline;
+  gap:5px;
+  flex-wrap:wrap;
+  font-weight:600;
+  font-size:var(--body);
+  margin-bottom:15px
+}
+.trampoline {
+  display:inline-flex;
+  position:relative;
+  align-items:center;
+  justify-content:center;
+  width:150px;
+  height:44px;
+  margin-inline:2px;
+  vertical-align:middle
+}
+.bounce-logo {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  position:relative;
+  transform-origin:center bottom;
+  animation:logo-bounce 2.75s infinite
+}
+.bounce-logo .cass-mark {
+  width:21px;
+  height:28px
+}
+.bounce-logo .cass-word {
+  width:100px;
+  height:26px
+}
+.trampoline-bed {
+  position:absolute;
+  bottom:0;
+  width:137px;
+  height:7px;
+  border-radius:50%;
+  border-bottom:2px solid var(--accent);
+  animation:bed-bounce 2.75s infinite
+}
+.about-right h3 {
+  font-size:var(--heading);
+  line-height:1.14;
+  font-weight:650;
+  letter-spacing:-.052em;
+  margin:0 0 24px
+}
+.about-right p {
+  margin:0 0 15px
+}
+@keyframes logo-bounce {
+  0%,100% {
+    transform:translateY(0)
+  }
+  19% {
+    transform:translateY(-23px)
+  }
+  39% {
+    transform:translateY(0) scaleY(.93)
+  }
+  51% {
+    transform:translateY(-11px)
+  }
+  64%,95% {
+    transform:translateY(0)
+  }
+}
+@keyframes bed-bounce {
+  0%,100%,19%,51% {
+    transform:scaleY(1)
+  }
+  39%,64% {
+    transform:scaleY(1.8)
+  }
+}
+.cta {
+  padding-block:85px;
+  text-align:center
+}
+.cta p {
+  margin:22px auto
+}
+.cta small {
+  margin-top:16px
+}
+.footer {
+  display:grid;
+  grid-template-columns:auto 1fr auto;
+  gap:30px;
+  align-items:center;
+  padding-block:30px;
+  line-height:1.6
+}
+.footer-contact {
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  align-items:center
+}
+.footer-contact>a {
+  font-weight:600;
+  color:var(--action)
+}
+.socials {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 18px;
+  color:var(--muted);
+  justify-content:center
+}
+.copyright {
+  white-space:nowrap
+}
+.scroll-progress {
+  display:none
+}
+.reveal {
+  opacity:1;
+  transform:none
+}
+@media(max-width:1050px) {
+  .container {
+    width:calc(100% - 64px)
+  }
+  .hero {
+    grid-template-columns:1fr 1fr;
+    gap:24px
+  }
+  .hero-visual {
+    aspect-ratio:.9
+  }
+  .hero-visual .app-layout {
+    grid-template-columns:1fr
+  }
+  .app-sidebar {
+    display:none
+  }
+  .report-grid {
+    gap:12px
+  }
+  .operation-card {
+    padding:14px
+  }
+  .route-feature,.route-feature.reverse {
+    gap:28px
+  }
+  .route-support {
+    top:365px
+  }
+  .moving-alert {
+    width:34vw
+  }
+  .footer {
+    grid-template-columns:1fr;
+    text-align:center;
+    justify-items:center
+  }
+}
+@media(max-width:800px) {
+  .container {
+    width:calc(100% - 40px)
+  }
+  .hero {
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:30px;
+    padding-block:48px 55px
+  }
+  .hero-visual {
+    aspect-ratio:1.25;
+    max-width:560px;
+    margin-inline:auto
+  }
+  .hero h1 {
+    font-size:var(--display)
+  }
+  .route-feature,.route-feature.reverse {
+    display:flex;
+    flex-direction:column;
+    padding-block:42px 80px;
+    gap:24px;
+    min-height:0
+  }
+  .route-feature .feature-visual {
+    width:100%;
+    height:690px
+  }
+  .route-feature h2 {
+    font-size:var(--heading)
+  }
+  .moving-alert {
+    width:min(390px,76vw)
+  }
+  .route-support {
+    top:365px
+  }
+  .report-grid {
+    grid-template-columns:1fr
+  }
+  .report-visual {
+    height:220px
+  }
+  .section-header {
+    display:block;
+    padding-block:35px 24px
+  }
+  .section-header>p {
+    margin-top:18px
+  }
+  .about-inner {
+    display:grid;
+    grid-template-columns:1fr;
+    gap:35px
+  }
+  .about {
+    padding:55px 0
+  }
+  .about h2 br {
+    display:none
+  }
+  .cta {
+    padding-block:55px
+  }
+  .hero-visual .app-top p {
+    display:none
+  }
+  .hero-visual .app-top {
+    margin-bottom:8px
+  }
+}
+@media(max-width:450px) {
+  .hero-visual {
+    aspect-ratio:.95
+  }
+  .hero-visual .app-main {
+    padding:10px
+  }
+  .route-feature .feature-visual {
+    height:720px
+  }
+  .route-support {
+    top:400px
+  }
+  .source-categories {
+    top:290px
+  }
+  .route-surface-title {
+    padding:15px
+  }
+  .route-surface-footer {
+    left:15px;
+    right:15px
+  }
+  .route-support {
+    left:12px;
+    right:12px
+  }
+  .moving-alert {
+    width:76vw;
+    padding:14px
+  }
+  .moving-alert-bottom {
+    margin-top:12px;
+    padding-top:8px
+  }
+  .nav .brand {
+    min-width:0
+  }
+  .footer .brand {
+    justify-content:center
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .bounce-logo,.trampoline-bed {
+    animation:none
+  }
+  .reveal {
+    transition:none
+  }
+}
+/* Avoid duplicate stage labels and floating text in the travelling card's path. */
+.route-surface-footer {
+  display:none
+}
+.route-support {
+  transition:none
+}
+.route-surface-title {
+  transition:none
+}
+.route-feature .overline,.route-feature .feature-number,.hero-visual .app-panel-title span,.button.small {
+  font-family:inherit;
+  font-size:var(--body);
+  letter-spacing:0
+}
+.route-feature .feature-visual {
+  height:700px
+}
+.route-support {
+  top:350px
+}
+.route-support .support-heading {
+  font-weight:600
+}
+.about .eyebrow {
+  margin-bottom:15px
+}
+.team-signature {
+  align-items:center
+}
+.hero-visual .app-panel-title span {
+  color:var(--muted)
+}
+@media(max-width:450px) {
+  .route-feature .feature-visual {
+    height:750px
+  }
+  .route-support {
+    top:400px
+  }
+  .hero-visual .app-shell {
+    font-size:var(--body)
+  }
+  .hero-visual .app-panel-title span {
+    display:none
+  }
+}
+.about h2 em {
+  font-family:inherit;
+  font-weight:inherit
+}
+.about-right {
+  padding:0;
+  border:0
+}
+.about-right h3 {
+  max-width:none;
+  width:auto
+}
+.about-inner {
+  min-height:0
+}
+.about h2,.about h2 em {
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif
+}
+.about-right h3 {
+  font-size:var(--heading)
+}
+.team-signature {
+  margin-top:10px
+}
+.navlinks .button {
+  font-size:var(--body)
+}
+dialog h2 {
+  font-size:var(--heading);
+  font-family:inherit;
+  line-height:1.12
+}
+dialog :is(p,label,input,select,button,.prototype-note) {
+  font-family:inherit;
+  font-size:var(--body)
+}
+.menu-panel :is(a,button) {
+  font-family:inherit;
+  font-size:var(--body)
+}
+.theme-toggle .theme-icon,.mobile-menu {
+  font-size:var(--body)
+}
+.alert-icon,.moving-alert .alert-reference,.moving-alert .moving-count,.moving-alert .moving-status {
+  font-family:inherit;
+  font-size:var(--body)
+}
+/* The moving card is intentionally above every part of the journey. */
+.moving-alert {
+  z-index:30!important
+}
+.route-feature .feature-copy {
+  z-index:10
+}
+.route-feature {
+  z-index:auto!important
+}
+/* One launch from the left-hand trampoline; the logo lands inline on the right. */
+.about {
+  overflow:visible
+}
+.about-inner {
+  position:relative;
+  overflow:visible
+}
+.about-inner>.reveal:first-child {
+  overflow:visible;
+  position:relative;
+  z-index:3
+}
+.launch-pad {
+  position:relative;
+  width:min(280px,90%);
+  height:155px;
+  margin:30px auto 0;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  overflow:visible
+}
+.trampoline-illustration {
+  width:100%;
+  height:auto;
+  color:var(--muted);
+  overflow:visible
+}
+.launch-bed {
+  transform-origin:140px 36px;
+  transform-box:view-box
+}
+.launch-logo {
+  position:absolute;
+  bottom:72px;
+  left:50%;
+  margin-left:-83px;
+  width:166px;
+  height:38px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  z-index:12;
+  will-change:transform
+}
+.launch-logo .cass-mark,.landing-logo .cass-mark {
+  width:30px;
+  height:35px
+}
+.launch-logo .cass-word,.landing-logo .cass-word {
+  width:128px;
+  height:35px
+}
+.about-right .team-statement {
+  font:650 var(--heading)/1.14 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  letter-spacing:-.052em;
+  margin:0 0 24px
+}
+.landing-logo {
+  display:inline-flex;
+  width:166px;
+  height:38px;
+  gap:7px;
+  align-items:center;
+  vertical-align:baseline;
+  justify-content:center;
+  opacity:0;
+  white-space:nowrap;
+  letter-spacing:normal;
+  position:relative;
+  top:4px
+}
+.landing-logo.landed {
+  opacity:1
+}
+.about-inner .reveal {
+  transform:none!important
+}
+.about-right {
+  position:relative;
+  z-index:1
+}
+@media(max-width:800px) {
+  .launch-pad {
+    margin:22px auto 0;
+    height:135px
+  }
+  .about-inner {
+    gap:26px
+  }
+  .landing-logo {
+    width:150px
+  }
+  .landing-logo .cass-word {
+    width:112px
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .landing-logo {
+    opacity:1
+  }
+  .launch-logo {
+    visibility:hidden
+  }
+}
+/* Rest the logo on the trampoline; only the entrance/re-entry triggers motion. */
+.launch-logo {
+  bottom:62px;
+  transform-origin:center bottom;
+  visibility:visible
+}
+.about {
+  overflow:hidden
+}
+.launch-pad {
+  margin-top:36px
+}
+.about-right .team-statement {
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-size:var(--heading);
+  font-weight:650
+}
+@media(prefers-reduced-motion:reduce) {
+  .launch-logo {
+    visibility:visible;
+    animation:none
+  }
+}
+.alert-intro {
+  padding-top:22px;
+  padding-bottom:0
+}
+.alert-intro p {
+  margin:0;
+  color:var(--muted);
+  font-size:var(--body);
+  line-height:1.6;
+  text-align:center
+}
+.launch-logo {
+  bottom:57px;
+  visibility:hidden;
+  transform-origin:center center
+}
+.landing-logo {
+  opacity:1;
+  vertical-align:middle;
+  top:-.05em;
+  transform-origin:center bottom
+}
+.landing-logo.awaiting {
+  opacity:0
+}
+.team-opening {
+  white-space:nowrap
+}
+.about-inner>.reveal:first-child {
+  z-index:5
+}
+@media(max-width:420px) {
+  .team-opening {
+    white-space:normal
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .launch-logo {
+    visibility:hidden!important
+  }
+  .landing-logo {
+    opacity:1!important
+  }
+}
+
+/* A readable mobile navigation fallback if page modules do not run. */
+@media (max-width: 800px) {
+  html:not(.navigation-ready) .mobile-menu {
+    display: none;
+  }
+  html:not(.navigation-ready) .menu-panel {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+  }
+}

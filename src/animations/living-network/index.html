@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'none'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panoreon | Cassphere</title>
+<meta name="description" content="An animated illustration of SOC challenges and Cassphere capabilities.">
+<link rel="icon" type="image/webp" href="../../assets/images/cassphere-mark-light.webp">
+<script src="../../assets/js/shared/theme-init.js">
+</script>
+<link rel="stylesheet" href="../../assets/css/accessibility.css">
+<link rel="stylesheet" href="../../assets/css/living-network.css">
+<script type="module" src="../../assets/js/pages/living-network.js">
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<main id="main" tabindex="-1">
+<noscript>
+<p class="noscript-note">Interactive demonstrations need JavaScript. For enquiries, email <a href="mailto:cassphere.ltd@gmail.com">cassphere.ltd@gmail.com</a>
+</p>
+</noscript>
+<header>
+<h1>Your SOC shouldn't be this hard.</h1>
+<p id="hint">Hover over the network to see what's holding it back.</p>
+</header>
+<div id="stage" class="stage" tabindex="0" aria-label="Hover or focus to explore SOC challenges and solutions">
+<svg id="network" viewbox="0 0 1000 560" role="img" aria-label="Four areas of SOC transformation">
+<g id="links">
+</g>
+<g id="particles">
+</g>
+<circle id="core" class="core" cx="500" cy="280" r="60">
+</circle>
+<text class="core-label" x="500" y="287">SOC</text>
+<g id="nodes">
+</g>
+<circle id="orb" class="orb" cx="500" cy="280" r="181">
+</circle>
+<defs>
+<radialgradient id="glowFade">
+<stop offset="0" stop-color="#39d8cc" stop-opacity=".38">
+</stop>
+<stop offset=".38" stop-color="#09a5a3" stop-opacity=".2">
+</stop>
+<stop offset="1" stop-color="#09a5a3" stop-opacity="0">
+</stop>
+</radialgradient>
+</defs>
+<g id="afterglow" class="afterglow">
+</g>
+<g id="letters">
+</g>
+<text id="endorse" class="endorse" x="453" y="342">by</text>
+<text id="cassphere" class="endorse" x="523" y="342">Cassphere</text>
+</svg>
+</div>
+<div class="status" aria-live="polite">
+<div id="phase" class="phase">EXPLORE THE SOC</div>
+<div id="caption" class="caption">Four areas. One connected security operation.</div>
+<div class="progress" id="progress" aria-hidden="true">
+</div>
+</div>
+</main>
+</body>
+</html>
+
